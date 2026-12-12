@@ -124,6 +124,7 @@ MIT licence. See CHANGELOG.md.
 ## More from Vivaminima
 
 - **LLM Budget Router Pro ($19)**, the paid edition of this tool, one-time payment on Gumroad: https://vivastory4.gumroad.com/l/llm-budget-router-pro
+- **Pro - Everything ($49)**: all 16 Pro tools in one bundle, one payment: https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle
 
   <a href="https://vivastory4.gumroad.com/l/llm-budget-router-pro"><img src="https://raw.githubusercontent.com/vivaminima/vivaminima/main/img/llm-budget-router-lite.png" width="480" alt="LLM Budget Router Pro"></a>
 
